@@ -10,5 +10,4 @@ New added paper:
 * https://www.mdpi.com/2072-4292/9/9/907/htm transfer learning on another domain -> unsupervised learning on source task while supervised learning on target task(Radar image classification)
 * https://www.sciencedirect.com/science/article/pii/S0925231216304623 related to how to transfer when training and testing dataset are not independent and identically distributed
 * https://link.springer.com/chapter/10.1007/978-3-319-16199-0_2  cross-dataset analysis
-* https://dl.acm.org/doi/pdf/10.1145/3291124 review and summary of transfer-learning methods for cross-dataset visual recognition
 * https://www.sciencedirect.com/science/article/pii/S0950705115000179 background learning of other unseen transfer learning methods 
