@@ -13,5 +13,6 @@ Paper list:
 New added paper:
 * https://arxiv.org/abs/1905.05901 - learning where and what to transfer
 * https://arxiv.org/pdf/1412.3474.pdf - DDC
-* https://arxiv.org/pdf/1607.01719.pdf CORAL loss for domain adaption
-* http://ise.thss.tsinghua.edu.cn/~mlong/doc/deep-adaptation-networks-icml15.pdf CAN
+* https://arxiv.org/pdf/1607.01719.pdf deep CORAL loss for domain adaption
+* http://ise.thss.tsinghua.edu.cn/~mlong/doc/deep-adaptation-networks-icml15.pdf DAN
+* https://arxiv.org/pdf/1910.05562.pdf - DTA
