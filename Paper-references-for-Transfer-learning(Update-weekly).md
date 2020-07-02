@@ -11,3 +11,6 @@ New added paper:
 * https://www.sciencedirect.com/science/article/pii/S0925231216304623 related to how to transfer when training and testing dataset are not independent and identically distributed
 * https://link.springer.com/chapter/10.1007/978-3-319-16199-0_2  cross-dataset analysis
 * https://www.sciencedirect.com/science/article/pii/S0950705115000179 background learning of other unseen transfer learning methods 
+
+
+*https://arxiv.org/pdf/1607.01719.pdf CORAL loss for domain adaption
