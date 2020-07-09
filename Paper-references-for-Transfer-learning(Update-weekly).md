@@ -10,9 +10,19 @@ Paper list:
 * https://www.sciencedirect.com/science/article/pii/S0950705115000179 background learning of other unseen transfer learning methods 
 
 
-New added paper:
+week5 added paper:
 * https://arxiv.org/abs/1905.05901 - learning where and what to transfer
 * https://arxiv.org/pdf/1412.3474.pdf - DDC
 * https://arxiv.org/pdf/1607.01719.pdf deep CORAL loss for domain adaption
 * http://ise.thss.tsinghua.edu.cn/~mlong/doc/deep-adaptation-networks-icml15.pdf DAN
 * https://arxiv.org/pdf/1910.05562.pdf - DTA
+
+
+week6 papers:(justify and improvement of chosen methods):
+* https://arxiv.org/pdf/1808.09347.pdf - JDDA
+* https://arxiv.org/abs/1602.04433 - RTN
+* https://arxiv.org/abs/1911.02685 - A Comprehensive Survey on Transfer Learning
+* https://arxiv.org/abs/1605.06636 - Joint Adaptation Networks 
+* https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Luo_Deep_Wavelet_Network_With_Domain_Adaptation_for_Single_Image_Demoireing_CVPRW_2020_paper.pdf - AWUDN
+* https://www.sciencedirect.com/science/article/pii/S003132031930425X#bib0013 - CAADA
+
